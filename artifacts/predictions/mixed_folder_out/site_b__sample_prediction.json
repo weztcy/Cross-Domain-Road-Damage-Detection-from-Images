@@ -1,0 +1,40 @@
+{
+  "input_path": "outputs/artifacts/predictions/_test_inputs/mixed_folder/site_b/sample.jpg",
+  "source_domain": "external_upload",
+  "orig_width": 512,
+  "orig_height": 512,
+  "status": "ok",
+  "error": "",
+  "operating_point": {
+    "conf_thresh": 0.25,
+    "nms_iou": 0.4
+  },
+  "count": 2,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_code": "D10",
+      "class_name": "Retak Melintang (D10)",
+      "confidence": 0.9223,
+      "bbox_xyxy": [
+        0.51,
+        261.82,
+        209.95,
+        294.7
+      ]
+    },
+    {
+      "class_id": 1,
+      "class_code": "D00",
+      "class_name": "Retak Memanjang (D00)",
+      "confidence": 0.5249,
+      "bbox_xyxy": [
+        135.13,
+        260.84,
+        166.91,
+        509.04
+      ]
+    }
+  ],
+  "overlay_path": "outputs/artifacts/predictions/mixed_folder_out/overlays/site_b__sample_overlay.png"
+}

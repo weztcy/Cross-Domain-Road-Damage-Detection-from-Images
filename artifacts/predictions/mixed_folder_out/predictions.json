@@ -1,0 +1,111 @@
+{
+  "status": "partial",
+  "protocol_path": "outputs/artifacts/evaluation/protocol.json",
+  "selected_run_id": "variant-01",
+  "selected_experiment": "variant",
+  "total_inputs": 4,
+  "succeeded": 2,
+  "failed": 2,
+  "results": [
+    {
+      "input_path": "outputs/artifacts/predictions/_test_inputs/mixed_folder/corrupt_image.jpg",
+      "status": "error",
+      "error": "CorruptImageError: UnidentifiedImageError: cannot identify image file 'C:\\\\Users\\\\Dimas\\\\Documents\\\\ml_cv_projects\\\\Cross Domain Road Damage Detection from Images\\\\outputs\\artifacts\\\\predictions\\\\_test_inputs\\\\mixed_folder\\\\corrupt_image.jpg'",
+      "detections": [],
+      "count": 0,
+      "overlay_path": "",
+      "json_path": ""
+    },
+    {
+      "input_path": "outputs/artifacts/predictions/_test_inputs/mixed_folder/notes.txt",
+      "status": "error",
+      "error": "UnsupportedFormatError: Extension '.txt' not in ['.bmp', '.jpeg', '.jpg', '.png', '.webp']",
+      "detections": [],
+      "count": 0,
+      "overlay_path": "",
+      "json_path": ""
+    },
+    {
+      "input_path": "outputs/artifacts/predictions/_test_inputs/mixed_folder/site_a/sample.jpg",
+      "source_domain": "external_upload",
+      "orig_width": 640,
+      "orig_height": 640,
+      "status": "ok",
+      "error": "",
+      "operating_point": {
+        "conf_thresh": 0.25,
+        "nms_iou": 0.4
+      },
+      "count": 2,
+      "detections": [
+        {
+          "class_id": 1,
+          "class_code": "D00",
+          "class_name": "Retak Memanjang (D00)",
+          "confidence": 0.7437,
+          "bbox_xyxy": [
+            573.29,
+            552.5,
+            632.67,
+            615.19
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_code": "D20",
+          "class_name": "Retak Kulit Buaya (D20)",
+          "confidence": 0.3221,
+          "bbox_xyxy": [
+            501.43,
+            458.39,
+            637.73,
+            551.57
+          ]
+        }
+      ],
+      "overlay_path": "outputs/artifacts/predictions/mixed_folder_out/overlays/site_a__sample_overlay.png",
+      "json_path": "outputs/artifacts/predictions/mixed_folder_out/site_a__sample_prediction.json"
+    },
+    {
+      "input_path": "outputs/artifacts/predictions/_test_inputs/mixed_folder/site_b/sample.jpg",
+      "source_domain": "external_upload",
+      "orig_width": 512,
+      "orig_height": 512,
+      "status": "ok",
+      "error": "",
+      "operating_point": {
+        "conf_thresh": 0.25,
+        "nms_iou": 0.4
+      },
+      "count": 2,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_code": "D10",
+          "class_name": "Retak Melintang (D10)",
+          "confidence": 0.9223,
+          "bbox_xyxy": [
+            0.51,
+            261.82,
+            209.95,
+            294.7
+          ]
+        },
+        {
+          "class_id": 1,
+          "class_code": "D00",
+          "class_name": "Retak Memanjang (D00)",
+          "confidence": 0.5249,
+          "bbox_xyxy": [
+            135.13,
+            260.84,
+            166.91,
+            509.04
+          ]
+        }
+      ],
+      "overlay_path": "outputs/artifacts/predictions/mixed_folder_out/overlays/site_b__sample_overlay.png",
+      "json_path": "outputs/artifacts/predictions/mixed_folder_out/site_b__sample_prediction.json"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "status": "error",
+  "input": "dataset/raw/DOES_NOT_EXIST_999.jpg",
+  "error": "InputNotFoundError: 'dataset/raw/DOES_NOT_EXIST_999.jpg' does not exist.",
+  "total_inputs": 0,
+  "succeeded": 0,
+  "failed": 1,
+  "results": []
+}

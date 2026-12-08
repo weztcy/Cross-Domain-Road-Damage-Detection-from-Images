@@ -1,0 +1,146 @@
+{
+  "status": "ok",
+  "protocol_path": "outputs/artifacts/evaluation/protocol.json",
+  "selected_run_id": "variant-01",
+  "selected_experiment": "variant",
+  "total_inputs": 6,
+  "succeeded": 6,
+  "failed": 0,
+  "results": [
+    {
+      "input_path": "outputs/artifacts/predictions/_test_inputs/unlabeled_gallery/China_MotorBike_001977.jpg",
+      "source_domain": "China_MotorBike",
+      "orig_width": 512,
+      "orig_height": 512,
+      "status": "ok",
+      "error": "",
+      "operating_point": {
+        "conf_thresh": 0.25,
+        "nms_iou": 0.4
+      },
+      "count": 1,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_code": "D10",
+          "class_name": "Retak Melintang (D10)",
+          "confidence": 0.9712,
+          "bbox_xyxy": [
+            1.18,
+            256.49,
+            504.61,
+            389.87
+          ]
+        }
+      ],
+      "overlay_path": "outputs/artifacts/predictions/unlabeled_test_gallery/overlays/China_MotorBike_001977_overlay.png",
+      "json_path": "outputs/artifacts/predictions/unlabeled_test_gallery/China_MotorBike_001977_prediction.json"
+    },
+    {
+      "input_path": "outputs/artifacts/predictions/_test_inputs/unlabeled_gallery/Czech_000003.jpg",
+      "source_domain": "Czech",
+      "orig_width": 600,
+      "orig_height": 600,
+      "status": "ok",
+      "error": "",
+      "operating_point": {
+        "conf_thresh": 0.25,
+        "nms_iou": 0.4
+      },
+      "count": 0,
+      "detections": [],
+      "overlay_path": "outputs/artifacts/predictions/unlabeled_test_gallery/overlays/Czech_000003_overlay.png",
+      "json_path": "outputs/artifacts/predictions/unlabeled_test_gallery/Czech_000003_prediction.json"
+    },
+    {
+      "input_path": "outputs/artifacts/predictions/_test_inputs/unlabeled_gallery/India_000004.jpg",
+      "source_domain": "India",
+      "orig_width": 720,
+      "orig_height": 720,
+      "status": "ok",
+      "error": "",
+      "operating_point": {
+        "conf_thresh": 0.25,
+        "nms_iou": 0.4
+      },
+      "count": 0,
+      "detections": [],
+      "overlay_path": "outputs/artifacts/predictions/unlabeled_test_gallery/overlays/India_000004_overlay.png",
+      "json_path": "outputs/artifacts/predictions/unlabeled_test_gallery/India_000004_prediction.json"
+    },
+    {
+      "input_path": "outputs/artifacts/predictions/_test_inputs/unlabeled_gallery/Japan_000007.jpg",
+      "source_domain": "Japan",
+      "orig_width": 600,
+      "orig_height": 600,
+      "status": "ok",
+      "error": "",
+      "operating_point": {
+        "conf_thresh": 0.25,
+        "nms_iou": 0.4
+      },
+      "count": 0,
+      "detections": [],
+      "overlay_path": "outputs/artifacts/predictions/unlabeled_test_gallery/overlays/Japan_000007_overlay.png",
+      "json_path": "outputs/artifacts/predictions/unlabeled_test_gallery/Japan_000007_prediction.json"
+    },
+    {
+      "input_path": "outputs/artifacts/predictions/_test_inputs/unlabeled_gallery/Norway_008161.jpg",
+      "source_domain": "Norway",
+      "orig_width": 3650,
+      "orig_height": 2044,
+      "status": "ok",
+      "error": "",
+      "operating_point": {
+        "conf_thresh": 0.25,
+        "nms_iou": 0.4
+      },
+      "count": 1,
+      "detections": [
+        {
+          "class_id": 1,
+          "class_code": "D00",
+          "class_name": "Retak Memanjang (D00)",
+          "confidence": 0.5997,
+          "bbox_xyxy": [
+            1580.93,
+            1425.41,
+            1717.55,
+            2039.61
+          ]
+        }
+      ],
+      "overlay_path": "outputs/artifacts/predictions/unlabeled_test_gallery/overlays/Norway_008161_overlay.png",
+      "json_path": "outputs/artifacts/predictions/unlabeled_test_gallery/Norway_008161_prediction.json"
+    },
+    {
+      "input_path": "outputs/artifacts/predictions/_test_inputs/unlabeled_gallery/United_States_004805.jpg",
+      "source_domain": "United_States",
+      "orig_width": 640,
+      "orig_height": 640,
+      "status": "ok",
+      "error": "",
+      "operating_point": {
+        "conf_thresh": 0.25,
+        "nms_iou": 0.4
+      },
+      "count": 1,
+      "detections": [
+        {
+          "class_id": 2,
+          "class_code": "D10",
+          "class_name": "Retak Melintang (D10)",
+          "confidence": 0.4809,
+          "bbox_xyxy": [
+            0.0,
+            438.51,
+            172.08,
+            459.87
+          ]
+        }
+      ],
+      "overlay_path": "outputs/artifacts/predictions/unlabeled_test_gallery/overlays/United_States_004805_overlay.png",
+      "json_path": "outputs/artifacts/predictions/unlabeled_test_gallery/United_States_004805_prediction.json"
+    }
+  ]
+}

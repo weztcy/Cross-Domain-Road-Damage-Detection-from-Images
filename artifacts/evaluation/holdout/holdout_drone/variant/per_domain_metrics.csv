@@ -1,0 +1,2 @@
+domain,num_images,num_gt_instances,map_50_95,map_50,macro_f1,excluded_ambiguous_domain_total
+China_Drone,1924,3068,0.13850818803475215,0.3158655906382306,0.37473312843276857,477

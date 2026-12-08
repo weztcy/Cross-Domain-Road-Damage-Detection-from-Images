@@ -1,0 +1,138 @@
+{
+  "selected_experiment": "variant",
+  "selected_run_id": "variant-01",
+  "comparison_table": [
+    {
+      "experiment": "baseline",
+      "run_id": "baseline-01",
+      "in_domain_map_50_95": 0.14518656169109279,
+      "in_domain_ap50": 0.36876904499206586,
+      "in_domain_macro_f1": 0.4443098657485503,
+      "drone_map_50_95": 0.13336913651052384,
+      "drone_ap50": 0.3065533749900401,
+      "drone_macro_f1": 0.35221136187302415,
+      "shared_classes": "D00,D10,D20,D40",
+      "in_shared_macro_ap": 0.1451865616910928,
+      "drone_shared_macro_ap": 0.13336913651052384,
+      "delta_shared_macro_ap": -0.011817425180568969
+    },
+    {
+      "experiment": "variant",
+      "run_id": "variant-01",
+      "in_domain_map_50_95": 0.15444444252936,
+      "in_domain_ap50": 0.3715051372186937,
+      "in_domain_macro_f1": 0.4470749543333271,
+      "drone_map_50_95": 0.13850818803475215,
+      "drone_ap50": 0.3158655906382306,
+      "drone_macro_f1": 0.37473312843276857,
+      "shared_classes": "D00,D10,D20,D40",
+      "in_shared_macro_ap": 0.15444444252936004,
+      "drone_shared_macro_ap": 0.13850818803475215,
+      "delta_shared_macro_ap": -0.015936254494607893
+    }
+  ],
+  "shared_class_analysis": {
+    "baseline": {
+      "shared_classes": [
+        "D00",
+        "D10",
+        "D20",
+        "D40"
+      ],
+      "in_domain_shared_macro_ap": 0.1451865616910928,
+      "drone_shared_macro_ap": 0.13336913651052384,
+      "delta_shared_macro_ap": -0.011817425180568969,
+      "in_domain_shared_macro_ap50": 0.36876904499206586,
+      "drone_shared_macro_ap50": 0.30655337499004015,
+      "per_class_delta": {
+        "D00": {
+          "in_ap": 0.18163857213465626,
+          "drone_ap": 0.14833049848190002,
+          "delta_ap": -0.03330807365275623,
+          "in_ap50": 0.402419833077379,
+          "drone_ap50": 0.3368659597268132,
+          "in_gt": 2356,
+          "drone_gt": 1426
+        },
+        "D10": {
+          "in_ap": 0.13283940226549448,
+          "drone_ap": 0.19535275275062652,
+          "delta_ap": 0.06251335048513204,
+          "in_ap50": 0.3609317993242779,
+          "drone_ap50": 0.49346407145444654,
+          "in_gt": 1029,
+          "drone_gt": 1263
+        },
+        "D20": {
+          "in_ap": 0.19064219669357205,
+          "drone_ap": 0.03853500405951637,
+          "delta_ap": -0.15210719263405567,
+          "in_ap50": 0.47778709371572337,
+          "drone_ap50": 0.08252738872165175,
+          "in_gt": 993,
+          "drone_gt": 293
+        },
+        "D40": {
+          "in_ap": 0.07562607567064851,
+          "drone_ap": 0.15125829075005245,
+          "delta_ap": 0.07563221507940394,
+          "in_ap50": 0.2339374538508831,
+          "drone_ap50": 0.31335608005724896,
+          "in_gt": 736,
+          "drone_gt": 86
+        }
+      }
+    },
+    "variant": {
+      "shared_classes": [
+        "D00",
+        "D10",
+        "D20",
+        "D40"
+      ],
+      "in_domain_shared_macro_ap": 0.15444444252936004,
+      "drone_shared_macro_ap": 0.13850818803475215,
+      "delta_shared_macro_ap": -0.015936254494607893,
+      "in_domain_shared_macro_ap50": 0.3715051372186937,
+      "drone_shared_macro_ap50": 0.3158655906382306,
+      "per_class_delta": {
+        "D00": {
+          "in_ap": 0.19615464229138027,
+          "drone_ap": 0.16007889509389656,
+          "delta_ap": -0.036075747197483715,
+          "in_ap50": 0.4122999732835029,
+          "drone_ap50": 0.3703426860358737,
+          "in_gt": 2356,
+          "drone_gt": 1426
+        },
+        "D10": {
+          "in_ap": 0.1436787636422825,
+          "drone_ap": 0.21657996697207832,
+          "delta_ap": 0.07290120332979583,
+          "in_ap50": 0.3685070809967081,
+          "drone_ap50": 0.48552933956614425,
+          "in_gt": 1029,
+          "drone_gt": 1263
+        },
+        "D20": {
+          "in_ap": 0.20896650424211635,
+          "drone_ap": 0.05559728807723594,
+          "delta_ap": -0.15336921616488042,
+          "in_ap50": 0.4933049821506731,
+          "drone_ap50": 0.11257317856316013,
+          "in_gt": 993,
+          "drone_gt": 293
+        },
+        "D40": {
+          "in_ap": 0.06897785994166102,
+          "drone_ap": 0.12177660199579772,
+          "delta_ap": 0.052798742054136705,
+          "in_ap50": 0.21190851244389053,
+          "drone_ap50": 0.2950171583877443,
+          "in_gt": 736,
+          "drone_gt": 86
+        }
+      }
+    }
+  }
+}

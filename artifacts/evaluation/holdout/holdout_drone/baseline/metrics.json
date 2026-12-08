@@ -1,0 +1,153 @@
+{
+  "run_id": "baseline-01",
+  "experiment": "baseline",
+  "split": "holdout_drone",
+  "checkpoint_path": "outputs/artifacts/runs/baseline-01/best.pt",
+  "checkpoint_sha256": "f052081c86b09c48469669e12479393e3ad19b5ec847ec5739403c2135876fb1",
+  "splits_csv_sha256": "eca06cfc85f5886e328310c300a6130fec6db377544689968fee89fe4f352923",
+  "operating_point": {
+    "conf_thresh": 0.3,
+    "nms_iou": 0.4,
+    "match_iou": 0.5
+  },
+  "summary": {
+    "num_images": 1924,
+    "num_gt_instances": 3068,
+    "map_50_95": 0.13336913651052384,
+    "map_50": 0.3065533749900401,
+    "map_75": 0.09423903437152564,
+    "map_small": 0.04436472732170951,
+    "map_medium": 0.12455372094383894,
+    "map_large": 0.15477179720032636,
+    "macro_f1_at_operating_point": 0.35221136187302415
+  },
+  "per_class": [
+    {
+      "class_code": "D00",
+      "class_name": "Retak Memanjang (D00)",
+      "gt_instances": 1426,
+      "ap_50_95": 0.14833049848190002,
+      "ap_50": 0.3368659597268132,
+      "precision": 0.4626984126984127,
+      "recall": 0.40883590462833097,
+      "f1": 0.43410275502606105,
+      "tp": 583,
+      "fp": 677,
+      "fn": 843,
+      "undefined_reason": ""
+    },
+    {
+      "class_code": "D10",
+      "class_name": "Retak Melintang (D10)",
+      "gt_instances": 1263,
+      "ap_50_95": 0.19535275275062652,
+      "ap_50": 0.49346407145444654,
+      "precision": 0.5763293310463122,
+      "recall": 0.5320665083135392,
+      "f1": 0.553314121037464,
+      "tp": 672,
+      "fp": 494,
+      "fn": 591,
+      "undefined_reason": ""
+    },
+    {
+      "class_code": "D20",
+      "class_name": "Retak Kulit Buaya (D20)",
+      "gt_instances": 293,
+      "ap_50_95": 0.03853500405951637,
+      "ap_50": 0.08252738872165175,
+      "precision": 0.16887417218543047,
+      "recall": 0.17406143344709898,
+      "f1": 0.17142857142857143,
+      "tp": 51,
+      "fp": 251,
+      "fn": 242,
+      "undefined_reason": ""
+    },
+    {
+      "class_code": "D40",
+      "class_name": "Lubang (D40)",
+      "gt_instances": 86,
+      "ap_50_95": 0.15125829075005245,
+      "ap_50": 0.31335608005724896,
+      "precision": 0.17094017094017094,
+      "recall": 0.46511627906976744,
+      "f1": 0.25,
+      "tp": 40,
+      "fp": 194,
+      "fn": 46,
+      "undefined_reason": ""
+    }
+  ],
+  "per_domain": {
+    "China_Drone": {
+      "domain": "China_Drone",
+      "num_images": 1924,
+      "num_gt_instances": 3068,
+      "map_50_95": 0.13336913651052384,
+      "map_50": 0.3065533749900401,
+      "macro_f1": 0.35221136187302415,
+      "excluded_ambiguous_domain_total": 477,
+      "per_class": {
+        "D00": {
+          "ap_50_95": 0.14833049848190002,
+          "ap_50": 0.3368659597268132,
+          "gt_instances": 1426
+        },
+        "D10": {
+          "ap_50_95": 0.19535275275062652,
+          "ap_50": 0.49346407145444654,
+          "gt_instances": 1263
+        },
+        "D20": {
+          "ap_50_95": 0.03853500405951637,
+          "ap_50": 0.08252738872165175,
+          "gt_instances": 293
+        },
+        "D40": {
+          "ap_50_95": 0.15125829075005245,
+          "ap_50": 0.31335608005724896,
+          "gt_instances": 86
+        }
+      },
+      "op_per_class": {
+        "D00": {
+          "tp": 583,
+          "fp": 677,
+          "fn": 843,
+          "gt_instances": 1426,
+          "precision": 0.4626984126984127,
+          "recall": 0.40883590462833097,
+          "f1": 0.43410275502606105
+        },
+        "D10": {
+          "tp": 672,
+          "fp": 494,
+          "fn": 591,
+          "gt_instances": 1263,
+          "precision": 0.5763293310463122,
+          "recall": 0.5320665083135392,
+          "f1": 0.553314121037464
+        },
+        "D20": {
+          "tp": 51,
+          "fp": 251,
+          "fn": 242,
+          "gt_instances": 293,
+          "precision": 0.16887417218543047,
+          "recall": 0.17406143344709898,
+          "f1": 0.17142857142857143
+        },
+        "D40": {
+          "tp": 40,
+          "fp": 194,
+          "fn": 46,
+          "gt_instances": 86,
+          "precision": 0.17094017094017094,
+          "recall": 0.46511627906976744,
+          "f1": 0.25
+        }
+      }
+    }
+  }
+}

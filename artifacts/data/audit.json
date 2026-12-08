@@ -1,0 +1,667 @@
+{
+  "total_paired_train_images": 38385,
+  "total_unlabeled_test_images": 9035,
+  "total_valid_images": 35490,
+  "total_valid_positive_images": 23766,
+  "total_valid_negative_images": 11724,
+  "total_excluded_images": 2895,
+  "total_valid_target_boxes": 55004,
+  "coordinate_convention": {
+    "format": "Pascal VOC [xmin, ymin, xmax, ymax] in pixels",
+    "starts_at_1_boxes_observed": 5013,
+    "edge_touching_boxes_observed": 13699,
+    "note": "Coordinates lie within [0, W] x [0, H] (many start at 1 from 1-indexed VOC tools); kept directly in pixel space and clipped to [0, W] x [0, H]."
+  },
+  "exact_duplicate_groups": [
+    {
+      "sha256": "1dbf9599919d661531f14b7070bc05d4db19198956cb8735176c54dae69fbc4e",
+      "image_ids": [
+        "United_States__United_States_001623",
+        "United_States__United_States_003917"
+      ]
+    }
+  ],
+  "near_duplicate_pair_count": 11138,
+  "near_duplicate_pairs_sample": [
+    {
+      "image_a": "China_Drone__China_Drone_000006",
+      "image_b": "China_Drone__China_Drone_000175",
+      "hamming_distance": 1,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000010",
+      "image_b": "China_Drone__China_Drone_001044",
+      "hamming_distance": 4,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000010",
+      "image_b": "China_Drone__China_Drone_002276",
+      "hamming_distance": 4,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000010",
+      "image_b": "China_Drone__China_Drone_002304",
+      "hamming_distance": 3,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000032",
+      "image_b": "China_Drone__China_Drone_000179",
+      "hamming_distance": 0,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000032",
+      "image_b": "China_Drone__China_Drone_001159",
+      "hamming_distance": 3,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000032",
+      "image_b": "China_Drone__China_Drone_001809",
+      "hamming_distance": 0,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000037",
+      "image_b": "China_Drone__China_Drone_000780",
+      "hamming_distance": 2,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000040",
+      "image_b": "China_Drone__China_Drone_000066",
+      "hamming_distance": 3,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000040",
+      "image_b": "China_Drone__China_Drone_001252",
+      "hamming_distance": 3,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000040",
+      "image_b": "China_Drone__China_Drone_001599",
+      "hamming_distance": 0,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000040",
+      "image_b": "China_Drone__China_Drone_001766",
+      "hamming_distance": 0,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000044",
+      "image_b": "China_Drone__China_Drone_000808",
+      "hamming_distance": 1,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000047",
+      "image_b": "China_Drone__China_Drone_000369",
+      "hamming_distance": 3,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000047",
+      "image_b": "China_Drone__China_Drone_000530",
+      "hamming_distance": 3,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000047",
+      "image_b": "China_Drone__China_Drone_000540",
+      "hamming_distance": 2,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000047",
+      "image_b": "China_Drone__China_Drone_000558",
+      "hamming_distance": 3,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000047",
+      "image_b": "China_Drone__China_Drone_000582",
+      "hamming_distance": 2,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000047",
+      "image_b": "China_Drone__China_Drone_000601",
+      "hamming_distance": 4,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000047",
+      "image_b": "China_Drone__China_Drone_000645",
+      "hamming_distance": 3,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000047",
+      "image_b": "China_Drone__China_Drone_001164",
+      "hamming_distance": 2,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000047",
+      "image_b": "China_Drone__China_Drone_001384",
+      "hamming_distance": 0,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000047",
+      "image_b": "China_Drone__China_Drone_001681",
+      "hamming_distance": 4,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000047",
+      "image_b": "China_Drone__China_Drone_001891",
+      "hamming_distance": 4,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000047",
+      "image_b": "China_Drone__China_Drone_002178",
+      "hamming_distance": 4,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000057",
+      "image_b": "China_Drone__China_Drone_000062",
+      "hamming_distance": 1,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000057",
+      "image_b": "China_Drone__China_Drone_000143",
+      "hamming_distance": 4,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000057",
+      "image_b": "China_Drone__China_Drone_000334",
+      "hamming_distance": 2,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000057",
+      "image_b": "China_Drone__China_Drone_000783",
+      "hamming_distance": 2,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000057",
+      "image_b": "China_Drone__China_Drone_000852",
+      "hamming_distance": 1,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000057",
+      "image_b": "China_Drone__China_Drone_001069",
+      "hamming_distance": 4,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000057",
+      "image_b": "China_Drone__China_Drone_001309",
+      "hamming_distance": 2,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000057",
+      "image_b": "China_Drone__China_Drone_001313",
+      "hamming_distance": 2,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000057",
+      "image_b": "China_Drone__China_Drone_001349",
+      "hamming_distance": 1,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000057",
+      "image_b": "China_Drone__China_Drone_001397",
+      "hamming_distance": 3,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000057",
+      "image_b": "China_Drone__China_Drone_001699",
+      "hamming_distance": 2,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000057",
+      "image_b": "China_Drone__China_Drone_001773",
+      "hamming_distance": 0,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000057",
+      "image_b": "China_Drone__China_Drone_001990",
+      "hamming_distance": 3,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000057",
+      "image_b": "China_Drone__China_Drone_002064",
+      "hamming_distance": 3,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000057",
+      "image_b": "China_Drone__China_Drone_002080",
+      "hamming_distance": 1,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000057",
+      "image_b": "China_Drone__China_Drone_002132",
+      "hamming_distance": 2,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000057",
+      "image_b": "China_Drone__China_Drone_002189",
+      "hamming_distance": 2,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000062",
+      "image_b": "China_Drone__China_Drone_000143",
+      "hamming_distance": 3,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000062",
+      "image_b": "China_Drone__China_Drone_000303",
+      "hamming_distance": 4,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000062",
+      "image_b": "China_Drone__China_Drone_000334",
+      "hamming_distance": 1,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000062",
+      "image_b": "China_Drone__China_Drone_000783",
+      "hamming_distance": 1,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000062",
+      "image_b": "China_Drone__China_Drone_000852",
+      "hamming_distance": 0,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000062",
+      "image_b": "China_Drone__China_Drone_001309",
+      "hamming_distance": 1,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000062",
+      "image_b": "China_Drone__China_Drone_001313",
+      "hamming_distance": 1,
+      "same_domain": true
+    },
+    {
+      "image_a": "China_Drone__China_Drone_000062",
+      "image_b": "China_Drone__China_Drone_001349",
+      "hamming_distance": 0,
+      "same_domain": true
+    }
+  ],
+  "issue_counts": {
+    "extra_only_image": 2895,
+    "ambiguous_extra_overlap": 2,
+    "non_positive_area_box": 1,
+    "exact_duplicate_sha256": 2,
+    "near_duplicate_candidate": 500
+  },
+  "cleaning_rules": {
+    "exclude_extra_only_images": true,
+    "drop_non_positive_boxes": true,
+    "clip_oob_boxes": true,
+    "ambiguous_overlap_iou_threshold": 0.5,
+    "ambiguous_overlap_policy": "drop_overlapping_target_box",
+    "min_box_side_px": 1.0
+  },
+  "domain_stats": {
+    "China_Drone": {
+      "total_paired_train": 2401,
+      "test_images_unlabeled": 0,
+      "valid_positive_images": 1919,
+      "valid_negative_images": 5,
+      "valid_total_images": 1924,
+      "excluded_images": 477,
+      "exclude_reasons": {
+        "extra_only_ambiguous": 477
+      },
+      "target_box_counts": {
+        "D00": 1426,
+        "D10": 1263,
+        "D20": 293,
+        "D40": 86
+      },
+      "total_valid_target_boxes": 3068,
+      "extra_box_counts": {
+        "Repair": 769,
+        "Block crack": 3
+      },
+      "dropped_box_count": 0,
+      "repaired_box_count": 0,
+      "edge_box_count": 1835,
+      "starts_at_1_count": 1144,
+      "box_area_stats": {
+        "min_px2": 220.0,
+        "median_px2": 6432.0,
+        "mean_px2": 12431.148956975228,
+        "p90_px2": 27742.400000000016,
+        "max_px2": 176295.0,
+        "median_rel_area": 0.0245361328125,
+        "coco_scale_counts": {
+          "medium_32^2_96^2": 1829,
+          "large_>=96^2": 1163,
+          "small_<32^2": 76
+        }
+      }
+    },
+    "China_MotorBike": {
+      "total_paired_train": 1977,
+      "test_images_unlabeled": 500,
+      "valid_positive_images": 1934,
+      "valid_negative_images": 0,
+      "valid_total_images": 1934,
+      "excluded_images": 43,
+      "exclude_reasons": {
+        "extra_only_ambiguous": 43
+      },
+      "target_box_counts": {
+        "D00": 2678,
+        "D10": 1096,
+        "D20": 641,
+        "D40": 235
+      },
+      "total_valid_target_boxes": 4650,
+      "extra_box_counts": {
+        "Repair": 277
+      },
+      "dropped_box_count": 0,
+      "repaired_box_count": 0,
+      "edge_box_count": 2140,
+      "starts_at_1_count": 1334,
+      "box_area_stats": {
+        "min_px2": 54.0,
+        "median_px2": 10951.5,
+        "mean_px2": 23195.25612903226,
+        "p90_px2": 59762.00000000001,
+        "max_px2": 235571.0,
+        "median_rel_area": 0.04177665710449219,
+        "coco_scale_counts": {
+          "large_>=96^2": 2507,
+          "medium_32^2_96^2": 1750,
+          "small_<32^2": 393
+        }
+      }
+    },
+    "Czech": {
+      "total_paired_train": 2829,
+      "test_images_unlabeled": 709,
+      "valid_positive_images": 1072,
+      "valid_negative_images": 1757,
+      "valid_total_images": 2829,
+      "excluded_images": 0,
+      "exclude_reasons": {},
+      "target_box_counts": {
+        "D00": 988,
+        "D10": 399,
+        "D20": 161,
+        "D40": 197
+      },
+      "total_valid_target_boxes": 1745,
+      "extra_box_counts": {},
+      "dropped_box_count": 0,
+      "repaired_box_count": 0,
+      "edge_box_count": 79,
+      "starts_at_1_count": 74,
+      "box_area_stats": {
+        "min_px2": 315.0,
+        "median_px2": 3876.0,
+        "mean_px2": 5689.2,
+        "p90_px2": 11843.600000000002,
+        "max_px2": 55080.0,
+        "median_rel_area": 0.010766666666666667,
+        "coco_scale_counts": {
+          "medium_32^2_96^2": 1339,
+          "small_<32^2": 114,
+          "large_>=96^2": 292
+        }
+      }
+    },
+    "India": {
+      "total_paired_train": 7706,
+      "test_images_unlabeled": 1959,
+      "valid_positive_images": 3222,
+      "valid_negative_images": 3921,
+      "valid_total_images": 7143,
+      "excluded_images": 563,
+      "exclude_reasons": {
+        "extra_only_ambiguous": 563
+      },
+      "target_box_counts": {
+        "D00": 1555,
+        "D10": 68,
+        "D20": 2021,
+        "D40": 3185
+      },
+      "total_valid_target_boxes": 6829,
+      "extra_box_counts": {
+        "D44": 1062,
+        "D01": 179,
+        "D11": 45,
+        "D50": 28,
+        "D43": 57,
+        "D0w0": 1
+      },
+      "dropped_box_count": 2,
+      "repaired_box_count": 0,
+      "edge_box_count": 1032,
+      "starts_at_1_count": 400,
+      "box_area_stats": {
+        "min_px2": 304.0,
+        "median_px2": 10738.0,
+        "mean_px2": 26538.31995899839,
+        "p90_px2": 78843.6,
+        "max_px2": 346368.0,
+        "median_rel_area": 0.020713734567901234,
+        "coco_scale_counts": {
+          "large_>=96^2": 3656,
+          "medium_32^2_96^2": 2863,
+          "small_<32^2": 310
+        }
+      }
+    },
+    "Japan": {
+      "total_paired_train": 10506,
+      "test_images_unlabeled": 2627,
+      "valid_positive_images": 7900,
+      "valid_negative_images": 794,
+      "valid_total_images": 8694,
+      "excluded_images": 1812,
+      "exclude_reasons": {
+        "extra_only_ambiguous": 1812
+      },
+      "target_box_counts": {
+        "D00": 4049,
+        "D10": 3979,
+        "D20": 6198,
+        "D40": 2243
+      },
+      "total_valid_target_boxes": 16469,
+      "extra_box_counts": {
+        "D44": 3995,
+        "D43": 736,
+        "D50": 3553
+      },
+      "dropped_box_count": 1,
+      "repaired_box_count": 0,
+      "edge_box_count": 5768,
+      "starts_at_1_count": 1286,
+      "box_area_stats": {
+        "min_px2": 88.0,
+        "median_px2": 6683.0,
+        "mean_px2": 21612.827554799926,
+        "p90_px2": 64753.60000000001,
+        "max_px2": 834667.0,
+        "median_rel_area": 0.018055555555555554,
+        "coco_scale_counts": {
+          "large_>=96^2": 6995,
+          "medium_32^2_96^2": 8123,
+          "small_<32^2": 1351
+        }
+      }
+    },
+    "Norway": {
+      "total_paired_train": 8161,
+      "test_images_unlabeled": 2040,
+      "valid_positive_images": 2914,
+      "valid_negative_images": 5247,
+      "valid_total_images": 8161,
+      "excluded_images": 0,
+      "exclude_reasons": {},
+      "target_box_counts": {
+        "D00": 8570,
+        "D10": 1730,
+        "D20": 468,
+        "D40": 461
+      },
+      "total_valid_target_boxes": 11229,
+      "extra_box_counts": {},
+      "dropped_box_count": 0,
+      "repaired_box_count": 0,
+      "edge_box_count": 515,
+      "starts_at_1_count": 3,
+      "box_area_stats": {
+        "min_px2": 96.06659999999614,
+        "median_px2": 18977.35679999999,
+        "mean_px2": 62074.26849097872,
+        "p90_px2": 174025.3416800001,
+        "max_px2": 1005171.5676,
+        "median_rel_area": 0.00252998272800253,
+        "coco_scale_counts": {
+          "medium_32^2_96^2": 3430,
+          "large_>=96^2": 7272,
+          "small_<32^2": 527
+        }
+      }
+    },
+    "United_States": {
+      "total_paired_train": 4805,
+      "test_images_unlabeled": 1200,
+      "valid_positive_images": 4805,
+      "valid_negative_images": 0,
+      "valid_total_images": 4805,
+      "excluded_images": 0,
+      "exclude_reasons": {},
+      "target_box_counts": {
+        "D00": 6750,
+        "D10": 3295,
+        "D20": 834,
+        "D40": 135
+      },
+      "total_valid_target_boxes": 11014,
+      "extra_box_counts": {},
+      "dropped_box_count": 0,
+      "repaired_box_count": 0,
+      "edge_box_count": 2330,
+      "starts_at_1_count": 772,
+      "box_area_stats": {
+        "min_px2": 208.0,
+        "median_px2": 7040.0,
+        "mean_px2": 12540.088886871255,
+        "p90_px2": 30173.600000000006,
+        "max_px2": 161024.0,
+        "median_rel_area": 0.0171875,
+        "coco_scale_counts": {
+          "medium_32^2_96^2": 5963,
+          "large_>=96^2": 4536,
+          "small_<32^2": 515
+        }
+      }
+    }
+  },
+  "audit_overlays": [
+    {
+      "name": "target_D00",
+      "image_id": "China_Drone__China_Drone_000001",
+      "path": "outputs/artifacts/data/audit_overlays/target_D00.png"
+    },
+    {
+      "name": "target_D10",
+      "image_id": "China_Drone__China_Drone_000000",
+      "path": "outputs/artifacts/data/audit_overlays/target_D10.png"
+    },
+    {
+      "name": "target_D20",
+      "image_id": "China_Drone__China_Drone_000004",
+      "path": "outputs/artifacts/data/audit_overlays/target_D20.png"
+    },
+    {
+      "name": "target_D40",
+      "image_id": "China_Drone__China_Drone_000048",
+      "path": "outputs/artifacts/data/audit_overlays/target_D40.png"
+    },
+    {
+      "name": "thin_crack",
+      "image_id": "China_Drone__China_Drone_000001",
+      "path": "outputs/artifacts/data/audit_overlays/thin_crack.png"
+    },
+    {
+      "name": "edge_touching",
+      "image_id": "China_Drone__China_Drone_000002",
+      "path": "outputs/artifacts/data/audit_overlays/edge_touching.png"
+    },
+    {
+      "name": "validated_negative",
+      "image_id": "China_Drone__China_Drone_000170",
+      "path": "outputs/artifacts/data/audit_overlays/validated_negative.png"
+    },
+    {
+      "name": "extra_label_mixed",
+      "image_id": "China_Drone__China_Drone_000064",
+      "path": "outputs/artifacts/data/audit_overlays/extra_label_mixed.png"
+    },
+    {
+      "name": "extra_only_excluded",
+      "image_id": "China_Drone__China_Drone_000023",
+      "path": "outputs/artifacts/data/audit_overlays/extra_only_excluded.png"
+    },
+    {
+      "name": "drone_sample",
+      "image_id": "China_Drone__China_Drone_000000",
+      "path": "outputs/artifacts/data/audit_overlays/drone_sample.png"
+    },
+    {
+      "name": "drone_repair_confounder",
+      "image_id": "China_Drone__China_Drone_000023",
+      "path": "outputs/artifacts/data/audit_overlays/drone_repair_confounder.png"
+    }
+  ],
+  "artifacts": {
+    "issues_csv": "outputs/artifacts/data/issues.csv",
+    "audit_records_jsonl": "outputs/artifacts/data/audit_records.jsonl"
+  }
+}

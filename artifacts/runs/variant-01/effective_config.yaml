@@ -1,0 +1,178 @@
+project:
+  name: Cross-Domain Road Damage Detection from Images
+  seed: 42
+  device: auto
+  num_workers: 6
+  pin_memory: true
+paths:
+  raw_dir: dataset/raw
+  manifests_dir: dataset/manifests
+  artifacts_dir: artifacts
+  audit_dir: outputs/artifacts/data
+  prepared_dir: outputs/artifacts/data/prepared
+  runs_dir: outputs/artifacts/runs
+  evaluation_dir: outputs/artifacts/evaluation
+  predictions_dir: outputs/artifacts/predictions
+  visualizations_dir: visualizations
+  screenshots_dir: screenshots
+data:
+  domains:
+  - China_Drone
+  - China_MotorBike
+  - Czech
+  - India
+  - Japan
+  - Norway
+  - United_States
+  holdout_cross_domain: China_Drone
+  target_classes:
+    D00:
+      id: 1
+      name: Retak Memanjang (D00)
+      english: Longitudinal Crack
+    D10:
+      id: 2
+      name: Retak Melintang (D10)
+      english: Transverse Crack
+    D20:
+      id: 3
+      name: Retak Kulit Buaya (D20)
+      english: Alligator Crack
+    D40:
+      id: 4
+      name: Lubang (D40)
+      english: Pothole
+  ambiguous_extra_labels:
+  - Repair
+  - Block crack
+  - D01
+  - D11
+  - D0w0
+  non_damage_extra_labels:
+  - D43
+  - D44
+  - D50
+  cleaning_rules:
+    exclude_extra_only_images: true
+    drop_non_positive_boxes: true
+    clip_oob_boxes: true
+    ambiguous_overlap_iou_threshold: 0.5
+    ambiguous_overlap_policy: drop_overlapping_target_box
+    min_box_side_px: 1.0
+splits:
+  train_ratio: 0.8
+  val_ratio: 0.1
+  holdout_in_domain_ratio: 0.1
+  near_dup_hamming_threshold: 4
+  sequence_gap_threshold: 5
+preprocessing:
+  min_size: 640
+  max_size: 1024
+  train_augmentations:
+    horizontal_flip_prob: 0.5
+    color_jitter:
+      brightness: 0.15
+      contrast: 0.15
+      saturation: 0.15
+      hue: 0.03
+model:
+  architecture: fasterrcnn_mobilenet_v3_large_fpn
+  weights: FasterRCNN_MobileNet_V3_Large_FPN_Weights.DEFAULT
+  weights_source: TorchVision official COCO_V1 pretrained weights (PyTorch/TorchVision)
+  trainable_backbone_layers: 5
+  box_detections_per_img: 100
+  box_score_thresh_eval: 0.05
+  box_nms_thresh_model: 0.5
+experiments:
+  baseline:
+    description: Natural per-image sampling across in-domain training distribution
+      (800 steps/epoch = 6,400 samples/epoch, 6,400 total updates)
+    sampling_strategy: natural
+    epochs: 8
+    batch_size: 8
+    amp: true
+    optimizer: adamw
+    lr: 0.0003
+    weight_decay: 0.0001
+    scheduler: cosine
+    warmup_steps: 300
+    grad_clip_norm: 10.0
+    max_steps_per_epoch: 800
+    smoke_test_steps: 2
+  variant:
+    description: Domain-uniform sampling (uniform domain selection, then uniform image
+      within domain; 800 steps/epoch, 6,400 total updates)
+    sampling_strategy: domain_uniform
+    epochs: 8
+    batch_size: 8
+    amp: true
+    optimizer: adamw
+    lr: 0.0003
+    weight_decay: 0.0001
+    scheduler: cosine
+    warmup_steps: 300
+    grad_clip_norm: 10.0
+    max_steps_per_epoch: 800
+    smoke_test_steps: 2
+evaluation:
+  selection_metric: map
+  tie_breaker:
+  - map_50
+  - macro_f1_at_050
+  - lowest_val_loss
+  operating_point_iou: 0.5
+  confidence_candidates:
+  - 0.15
+  - 0.2
+  - 0.25
+  - 0.3
+  - 0.35
+  - 0.4
+  - 0.45
+  - 0.5
+  - 0.55
+  - 0.6
+  - 0.7
+  nms_iou_candidates:
+  - 0.4
+  - 0.5
+  - 0.6
+  min_domain_support_for_table: 20
+inference:
+  batch_size: 4
+  supported_extensions:
+  - .jpg
+  - .jpeg
+  - .png
+  - .bmp
+  - .webp
+  empty_test_threshold: 0.9999
+runtime:
+  experiment: variant
+  run_id: variant-01
+  smoke_test: false
+  resume: false
+  splits_csv_sha256: eca06cfc85f5886e328310c300a6130fec6db377544689968fee89fe4f352923
+  torch_version: 2.14.1+cu126
+  torchvision_version: 0.29.1+cu126
+  device: cuda
+  gpu_name: NVIDIA GeForce RTX 2070 SUPER
+  preprocessing_spec:
+    input_color_space: RGB
+    tensor_dtype: torch.float32
+    pixel_range_before_model_norm: '[0.0, 1.0]'
+    resize_strategy: Aspect-ratio-preserving resize via TorchVision GeneralizedRCNNTransform
+    min_size: 640
+    max_size: 1024
+    batch_padding: Zero-pad right/bottom to divisible-by-32 batch max dimensions (ImageList)
+    normalization_mean:
+    - 0.485
+    - 0.456
+    - 0.406
+    normalization_std:
+    - 0.229
+    - 0.224
+    - 0.225
+    coordinate_inverse_mapping: GeneralizedRCNNTransform.postprocess scales predicted
+      boxes from resized tensor coordinates back to original input image (H, W) pixels,
+      clipped to [0, W] x [0, H].

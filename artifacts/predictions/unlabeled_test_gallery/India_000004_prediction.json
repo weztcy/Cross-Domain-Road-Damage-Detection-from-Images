@@ -1,0 +1,15 @@
+{
+  "input_path": "outputs/artifacts/predictions/_test_inputs/unlabeled_gallery/India_000004.jpg",
+  "source_domain": "India",
+  "orig_width": 720,
+  "orig_height": 720,
+  "status": "ok",
+  "error": "",
+  "operating_point": {
+    "conf_thresh": 0.25,
+    "nms_iou": 0.4
+  },
+  "count": 0,
+  "detections": [],
+  "overlay_path": "outputs/artifacts/predictions/unlabeled_test_gallery/overlays/India_000004_overlay.png"
+}

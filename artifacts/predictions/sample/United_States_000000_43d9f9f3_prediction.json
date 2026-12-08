@@ -1,0 +1,40 @@
+{
+  "input_path": "dataset/raw/RDD2022_United_States/United_States/train/images/United_States_000000.jpg",
+  "source_domain": "United_States",
+  "orig_width": 640,
+  "orig_height": 640,
+  "status": "ok",
+  "error": "",
+  "operating_point": {
+    "conf_thresh": 0.25,
+    "nms_iou": 0.4
+  },
+  "count": 2,
+  "detections": [
+    {
+      "class_id": 1,
+      "class_code": "D00",
+      "class_name": "Retak Memanjang (D00)",
+      "confidence": 0.7437,
+      "bbox_xyxy": [
+        573.29,
+        552.5,
+        632.67,
+        615.19
+      ]
+    },
+    {
+      "class_id": 3,
+      "class_code": "D20",
+      "class_name": "Retak Kulit Buaya (D20)",
+      "confidence": 0.3221,
+      "bbox_xyxy": [
+        501.43,
+        458.39,
+        637.73,
+        551.57
+      ]
+    }
+  ],
+  "overlay_path": "outputs/artifacts/predictions/sample/overlays/United_States_000000_43d9f9f3_overlay.png"
+}

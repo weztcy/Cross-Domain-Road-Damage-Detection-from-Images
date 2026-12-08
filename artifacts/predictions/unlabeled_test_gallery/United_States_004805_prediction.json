@@ -1,0 +1,28 @@
+{
+  "input_path": "outputs/artifacts/predictions/_test_inputs/unlabeled_gallery/United_States_004805.jpg",
+  "source_domain": "United_States",
+  "orig_width": 640,
+  "orig_height": 640,
+  "status": "ok",
+  "error": "",
+  "operating_point": {
+    "conf_thresh": 0.25,
+    "nms_iou": 0.4
+  },
+  "count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_code": "D10",
+      "class_name": "Retak Melintang (D10)",
+      "confidence": 0.4809,
+      "bbox_xyxy": [
+        0.0,
+        438.51,
+        172.08,
+        459.87
+      ]
+    }
+  ],
+  "overlay_path": "outputs/artifacts/predictions/unlabeled_test_gallery/overlays/United_States_004805_overlay.png"
+}

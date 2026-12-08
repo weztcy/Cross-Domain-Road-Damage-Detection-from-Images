@@ -1,0 +1,28 @@
+{
+  "input_path": "outputs/artifacts/predictions/_test_inputs/unlabeled_gallery/China_MotorBike_001977.jpg",
+  "source_domain": "China_MotorBike",
+  "orig_width": 512,
+  "orig_height": 512,
+  "status": "ok",
+  "error": "",
+  "operating_point": {
+    "conf_thresh": 0.25,
+    "nms_iou": 0.4
+  },
+  "count": 1,
+  "detections": [
+    {
+      "class_id": 2,
+      "class_code": "D10",
+      "class_name": "Retak Melintang (D10)",
+      "confidence": 0.9712,
+      "bbox_xyxy": [
+        1.18,
+        256.49,
+        504.61,
+        389.87
+      ]
+    }
+  ],
+  "overlay_path": "outputs/artifacts/predictions/unlabeled_test_gallery/overlays/China_MotorBike_001977_overlay.png"
+}

@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "device": "cuda",
+  "amp": true,
+  "optimizer_steps": 2,
+  "train_losses": [
+    3.0595061779022217,
+    2.744856595993042
+  ],
+  "seen_label_ids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "sample_tensor_shapes": [
+    [
+      3,
+      640,
+      640
+    ],
+    [
+      3,
+      640,
+      640
+    ],
+    [
+      3,
+      640,
+      640
+    ],
+    [
+      3,
+      640,
+      640
+    ]
+  ],
+  "val_output_boxes_count": 100,
+  "sample_image_id": "China_MotorBike__China_MotorBike_000017",
+  "sample_orig_size": [
+    512,
+    512
+  ],
+  "sample_resized_size": [
+    640,
+    640
+  ],
+  "checkpoint_reloaded": true,
+  "overlay_path": "outputs/artifacts/runs/smoke-01/smoke_overlay.png",
+  "splits_csv_sha256": "eca06cfc85f5886e328310c300a6130fec6db377544689968fee89fe4f352923"
+}

@@ -1,0 +1,61 @@
+# Python & virtual environments
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter, testing, linting & typechecking caches
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# IDEs & OS artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Temporary browser profiles & ML runtime caches
+_edge_tmp_profile/
+**/_edge_tmp_profile/
+.temp_edge_profile*/
+.temp*/
+.cache/
+catboost_info/
+
+# Heavy model weights & binary blobs
+*.safetensors
+*.arrow
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.h5
+
+# Heavy raw dataset & large generated data artifacts (>50 MB)
+dataset/raw/
+dataset/train/
+dataset/validation/
+dataset/test/
+artifacts/data/audit_records.jsonl
+artifacts/data/splits.csv
+artifacts/data/prepared/

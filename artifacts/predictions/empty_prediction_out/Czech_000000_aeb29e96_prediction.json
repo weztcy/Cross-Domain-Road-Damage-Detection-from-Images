@@ -1,0 +1,15 @@
+{
+  "input_path": "dataset/raw/RDD2022_Czech/Czech/train/images/Czech_000000.jpg",
+  "source_domain": "Czech",
+  "orig_width": 600,
+  "orig_height": 600,
+  "status": "ok",
+  "error": "",
+  "operating_point": {
+    "conf_thresh": 0.9999,
+    "nms_iou": 0.4
+  },
+  "count": 0,
+  "detections": [],
+  "overlay_path": "outputs/artifacts/predictions/empty_prediction_out/overlays/Czech_000000_aeb29e96_overlay.png"
+}

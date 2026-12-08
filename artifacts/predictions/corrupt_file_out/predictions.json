@@ -1,0 +1,20 @@
+{
+  "status": "error",
+  "protocol_path": "outputs/artifacts/evaluation/protocol.json",
+  "selected_run_id": "variant-01",
+  "selected_experiment": "variant",
+  "total_inputs": 1,
+  "succeeded": 0,
+  "failed": 1,
+  "results": [
+    {
+      "input_path": "outputs/artifacts/predictions/_test_inputs/broken_standalone.jpg",
+      "status": "error",
+      "error": "CorruptImageError: OSError: Truncated File Read",
+      "detections": [],
+      "count": 0,
+      "overlay_path": "",
+      "json_path": ""
+    }
+  ]
+}

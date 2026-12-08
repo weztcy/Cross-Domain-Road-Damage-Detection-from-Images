@@ -1,0 +1,138 @@
+{
+  "protocol_version": "1.0",
+  "splits_csv_path": "outputs/artifacts/data/splits.csv",
+  "splits_csv_sha256": "eca06cfc85f5886e328310c300a6130fec6db377544689968fee89fe4f352923",
+  "selected_run_id": "variant-01",
+  "selected_experiment": "variant",
+  "selection_metric": "map",
+  "tie_breaker_rules": [
+    "map_50",
+    "macro_f1_at_050",
+    "lowest_val_loss"
+  ],
+  "leaderboard": [
+    {
+      "run_id": "variant-01",
+      "experiment": "variant",
+      "map_50_95": 0.1688520308983446,
+      "map_50": 0.39773494067327236,
+      "macro_f1": 0.46189404545184526,
+      "min_val_loss": 0.2613293758061315,
+      "conf_thresh": 0.25,
+      "nms_iou": 0.4
+    },
+    {
+      "run_id": "baseline-01",
+      "experiment": "baseline",
+      "map_50_95": 0.15915921869866564,
+      "map_50": 0.37874050444050167,
+      "macro_f1": 0.4518523227341503,
+      "min_val_loss": 0.2518812590833044,
+      "conf_thresh": 0.3,
+      "nms_iou": 0.4
+    }
+  ],
+  "evaluator": {
+    "library": "pycocotools",
+    "version": "2.0.11",
+    "iou_thresholds": "0.50:0.05:0.95",
+    "operating_point_iou": 0.5,
+    "class_map": {
+      "D00": {
+        "id": 1,
+        "name": "Retak Memanjang (D00)",
+        "english": "Longitudinal Crack"
+      },
+      "D10": {
+        "id": 2,
+        "name": "Retak Melintang (D10)",
+        "english": "Transverse Crack"
+      },
+      "D20": {
+        "id": 3,
+        "name": "Retak Kulit Buaya (D20)",
+        "english": "Alligator Crack"
+      },
+      "D40": {
+        "id": 4,
+        "name": "Lubang (D40)",
+        "english": "Pothole"
+      }
+    }
+  },
+  "model_architecture": "fasterrcnn_mobilenet_v3_large_fpn",
+  "weights_source": "TorchVision official COCO_V1 pretrained weights (PyTorch/TorchVision)",
+  "preprocessing": {
+    "input_color_space": "RGB",
+    "tensor_dtype": "torch.float32",
+    "pixel_range_before_model_norm": "[0.0, 1.0]",
+    "resize_strategy": "Aspect-ratio-preserving resize via TorchVision GeneralizedRCNNTransform",
+    "min_size": 640,
+    "max_size": 1024,
+    "batch_padding": "Zero-pad right/bottom to divisible-by-32 batch max dimensions (ImageList)",
+    "normalization_mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "normalization_std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "coordinate_inverse_mapping": "GeneralizedRCNNTransform.postprocess scales predicted boxes from resized tensor coordinates back to original input image (H, W) pixels, clipped to [0, W] x [0, H]."
+  },
+  "candidates": {
+    "baseline": {
+      "run_id": "baseline-01",
+      "experiment": "baseline",
+      "checkpoint_path": "outputs/artifacts/runs/baseline-01/best.pt",
+      "checkpoint_sha256": "f052081c86b09c48469669e12479393e3ad19b5ec847ec5739403c2135876fb1",
+      "operating_point": {
+        "conf_thresh": 0.3,
+        "nms_iou": 0.4,
+        "match_iou": 0.5,
+        "selection_criterion": "Maximize macro F1 at IoU 0.50 across target classes with GT"
+      },
+      "validation_summary": {
+        "num_images": 3359,
+        "num_gt_instances": 4832,
+        "map_50_95": 0.15915921869866564,
+        "map_50": 0.37874050444050167,
+        "map_75": 0.11201183733691136,
+        "map_small": 0.018868745844592888,
+        "map_medium": 0.10164823661607929,
+        "map_large": 0.2131054272961172,
+        "macro_f1_at_operating_point": 0.4518523227341503
+      }
+    },
+    "variant": {
+      "run_id": "variant-01",
+      "experiment": "variant",
+      "checkpoint_path": "outputs/artifacts/runs/variant-01/best.pt",
+      "checkpoint_sha256": "c9a267ce07256daa5909b151ba4d778e959e58a14ff3a04b68589c6b958d0a01",
+      "operating_point": {
+        "conf_thresh": 0.9999,
+        "nms_iou": 0.4,
+        "match_iou": 0.5,
+        "selection_criterion": "Maximize macro F1 at IoU 0.50 across target classes with GT"
+      },
+      "validation_summary": {
+        "num_images": 3359,
+        "num_gt_instances": 4832,
+        "map_50_95": 0.1688520308983446,
+        "map_50": 0.39773494067327236,
+        "map_75": 0.11557441342346886,
+        "map_small": 0.020559208780336805,
+        "map_medium": 0.1128369661774224,
+        "map_large": 0.2213594232396653,
+        "macro_f1_at_operating_point": 0.46189404545184526
+      }
+    }
+  },
+  "holdout_splits": [
+    "holdout_in_domain",
+    "holdout_drone"
+  ],
+  "frozen": true
+}

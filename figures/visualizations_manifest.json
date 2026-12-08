@@ -1,0 +1,59 @@
+{
+  "visualizations": [
+    "outputs/visualizations/01_domain_and_split_coverage.png",
+    "outputs/visualizations/02_damage_class_distribution.png",
+    "outputs/visualizations/03_training_curves.png",
+    "outputs/visualizations/04_in_domain_vs_drone.png",
+    "outputs/visualizations/05_error_examples.png"
+  ],
+  "error_examples_selected": [
+    {
+      "image_id": "China_MotorBike__China_MotorBike_000030",
+      "domain": "China_MotorBike",
+      "split": "holdout_in_domain",
+      "caption": "In-Domain Berhasil | China_MotorBike__China_MotorBike_000030 | TP=3, FP=0, FN=0",
+      "gt_count": 3,
+      "pred_count": 3
+    },
+    {
+      "image_id": "Czech__Czech_000148",
+      "domain": "Czech",
+      "split": "holdout_in_domain",
+      "caption": "Retak Tipis Terlewat (FN) | Czech__Czech_000148 | GT=1, Pred=0",
+      "gt_count": 1,
+      "pred_count": 0
+    },
+    {
+      "image_id": "Czech__Czech_000057",
+      "domain": "Czech",
+      "split": "holdout_in_domain",
+      "caption": "False Positive Permukaan | Czech__Czech_000057 | GT=0 (Negatif), Pred=1",
+      "gt_count": 0,
+      "pred_count": 1
+    },
+    {
+      "image_id": "China_Drone__China_Drone_000005",
+      "domain": "China_Drone",
+      "split": "holdout_drone",
+      "caption": "Drone Berhasil | China_Drone__China_Drone_000005 | TP=2, FP=0, FN=0",
+      "gt_count": 2,
+      "pred_count": 2
+    },
+    {
+      "image_id": "China_Drone__China_Drone_000009",
+      "domain": "China_Drone",
+      "split": "holdout_drone",
+      "caption": "Drone Objek Kecil Terlewat | China_Drone__China_Drone_000009 | GT=4, TP=0, FN=4",
+      "gt_count": 4,
+      "pred_count": 0
+    },
+    {
+      "image_id": "China_Drone__China_Drone_000000",
+      "domain": "China_Drone",
+      "split": "holdout_drone",
+      "caption": "Drone False Positive / Repair | China_Drone__China_Drone_000000 | TP=0, FP=1, FN=1",
+      "gt_count": 1,
+      "pred_count": 1
+    }
+  ]
+}
